@@ -1,4 +1,4 @@
-# 雷神笔记本控制中心 
+# 基于雷神笔记本原厂控制中心ControlCenter改进的轻量化控制中心Thunderobot Precision Console
 
 面向雷神（Thunderobot / 广达 Quanta 模具）游戏本的超轻量、现代化原生 WPF 硬件控制中心，灵感源自开源项目 G-Helper。
 
