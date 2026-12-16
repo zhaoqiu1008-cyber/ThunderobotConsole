@@ -4,6 +4,20 @@
 
 纯原生 `.NET Framework 4.8`（Windows 10/11 系统自带，无需额外安装运行库），编译产物仅约 **50 KB**，**零 WebView2 进程、零广告、零后台多余服务**，直接对接主板原厂 ACPI WMI（`root\wmi` → `RW_GMWMI`）与 `nvml.dll`。
 
+<p align="center">
+  <img src="docs/preview.png" alt="Thunderobot Precision Console 实机界面预览" width="420" />
+</p>
+
+> 实机运行效果（i9-13900HX + RTX 5070 Ti Laptop GPU）：双通道实时温度与波形、精确风扇 RPM、功耗模式一键切换、键盘背光直调与内联 5 点拖拽温控曲线。
+
+---
+
+## 快速下载（推荐）
+
+无需自己编译，直接前往本仓库右侧 **[Releases](https://github.com/zhaoqiu1008-cyber/ThunderobotConsole/releases)** 下载最新版 `ThunderobotConsole-v1.0.0-win-x64.zip`：
+1. 解压到任意固定目录（确保 `ThunderobotConsole.exe` 和 `ThunderobotConsole.exe.config` 在同一目录）；
+2. 双击 `ThunderobotConsole.exe` 即可运行（支持 `/tray` 参数开机静默驻留托盘）。
+
 ---
 
 ## 为什么做这个项目？
