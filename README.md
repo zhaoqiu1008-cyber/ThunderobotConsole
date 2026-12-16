@@ -1,6 +1,6 @@
-# Thunderobot Precision Console
+# 雷神笔记本控制中心 
 
-面向**雷神（Thunderobot / 广达 Quanta 模具）**游戏本的超轻量、现代化原生 WPF 硬件控制中心，灵感源自开源项目 G-Helper。
+面向雷神（Thunderobot / 广达 Quanta 模具）游戏本的超轻量、现代化原生 WPF 硬件控制中心，灵感源自开源项目 G-Helper。
 
 纯原生 `.NET Framework 4.8`（Windows 10/11 系统自带，无需额外安装运行库），编译产物仅约 **50 KB**，**零 WebView2 进程、零广告、零后台多余服务**，直接对接主板原厂 ACPI WMI（`root\wmi` → `RW_GMWMI`）与 `nvml.dll`。
 
@@ -49,7 +49,7 @@
 
 ## 适用机型与底层协议说明
 
-本项目已在 **广达（Quanta）代工的雷神游戏本**（i9-13900HX + RTX 5070 Ti Laptop GPU，Windows 11）上实测通过。只要你的设备存在 WMI 类 `root\wmi` → `RW_GMWMI`（32 字节 `BufferBytes`），即可兼容：
+本项目已在 广达（Quanta）代工的雷神游戏本猎刃16（i9-13900HX + RTX 5070 Ti Laptop GPU，Windows 11）上实测通过。只要你的设备存在 WMI 类 `root\wmi` → `RW_GMWMI`（32 字节 `BufferBytes`），即可兼容：
 
 | 功能 | WMI 命令 (`a0` / `a1`) | 参数 / 返回值说明 |
 | :--- | :--- | :--- |
